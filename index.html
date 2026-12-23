@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Devil Gaming TopUp</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #090d18;
+  color: white;
+  text-align: center;
+}
+header {
+  background: #171d30;
+  padding: 25px 10px;
+  color: #ff4141;
+  font-size: 25px;
+  font-weight: bold;
+}
+.box {
+  background: #171d30;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 15px;
+}
+input, select, button {
+  width: 90%;
+  padding: 14px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: none;
+  font-size: 16px;
+}
+button {
+  background: #e52c42;
+  color: white;
+  font-weight: bold;
+}
+.package {
+  border: 1px solid #e52c42;
+  padding: 12px;
+  margin: 10px;
+  border-radius: 10px;
+}
+</style>
+</head>
+<body>
+
+<header>🔥 DEVIL GAMING TOPUP 🔥</header>
+
+<div class="box">
+<h2>FREE FIRE TOP UP</h2>
+<p>Welcome to Devil Gaming</p>
+
+<div class="package">💎 100 Diamonds - Price: Set Price</div>
+<div class="package">💎 310 Diamonds - Price: Set Price</div>
+<div class="package">💎 520 Diamonds - Price: Set Price</div>
+<div class="package">💎 1060 Diamonds - Price: Set Price</div>
+
+<h3>Place Your Order</h3>
+
+<input id="uid" placeholder="Enter Free Fire UID">
+
+<select id="pack">
+<option>100 Diamonds</option>
+<option>310 Diamonds</option>
+<option>520 Diamonds</option>
+<option>1060 Diamonds</option>
+</select>
+
+<select id="payment">
+<option>Easypaisa</option>
+<option>JazzCash</option>
+</select>
+
+<button onclick="order()">PLACE ORDER</button>
+<p id="result"></p>
+</div>
+
+<script>
+function order() {
+ let uid = document.getElementById("uid").value;
+ let pack = document.getElementById("pack").value;
+ let payment = document.getElementById("payment").value;
+
+ if(!uid) {
+  alert("Please enter your Free Fire UID");
+  return;
+ }
+
+ document.getElementById("result").innerText =
+ "Order details prepared! UID: " + uid +
+ " | Package: " + pack + " | Payment: " + payment;
+}
+</script>
+
+</body>
+</html>
